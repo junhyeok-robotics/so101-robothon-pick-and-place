@@ -16,9 +16,8 @@ Rather than relying purely on nominal CAD/URDF kinematics, this codebase focuses
 ---
 
 ## Demo Videos
+- **Mission A (Pre-Competition Test Run):** `[https://youtube.com/shorts/6NFqcSzPXUU?feature=share]` — Practice test run demonstrating pitched multi-layer grasping, structural sag compensation (`SAG_Z_MM`), and post-placement alignment nudging.
 - **Mission B (Competition Run):** `[https://youtube.com/shorts/a34PK2ONh5Y?feature=share]` — Live competition run demonstrating `B → G → R` priority sorting, slot-specific release heights, and board-state verification.
-- **Mission A (Pre-Competition Test Run):** `[Add YouTube / Google Drive Link]` — Practice test run demonstrating pitched multi-layer grasping, structural sag compensation (`SAG_Z_MM`), and post-placement alignment nudging.
-
 ---
 
 ## Repository Structure
