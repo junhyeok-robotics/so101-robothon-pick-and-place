@@ -21,9 +21,9 @@ Rather than relying purely on nominal CAD/URDF kinematics, this codebase focuses
 ---
 
 
-<img width="3503" height="2399" alt="20261129_204444" src="https://github.com/user-attachments/assets/fcccbba6-964d-41e2-ba8c-2c6eeeb53671" />
-<img width="3000" height="4000" alt="1795960953523" src="https://github.com/user-attachments/assets/1bdad483-3583-4e97-bb39-4ef8f97a8b30" />
-<img width="1080" height="1306" alt="Screenshot_20261130_003850_Instagram" src="https://github.com/user-attachments/assets/e84ba1a6-825a-4d11-ad45-0f6ae40419f4" />
+<img width="1200" height="1200" alt="20261129_204444" src="https://github.com/user-attachments/assets/fcccbba6-964d-41e2-ba8c-2c6eeeb53671" />
+<img width="1200" height="1200" alt="1795960953523" src="https://github.com/user-attachments/assets/1bdad483-3583-4e97-bb39-4ef8f97a8b30" />
+<img width="1200" height="1200" alt="Screenshot_20261130_003850_Instagram" src="https://github.com/user-attachments/assets/e84ba1a6-825a-4d11-ad45-0f6ae40419f4" />
 
 ## Repository Structure
 ```text
